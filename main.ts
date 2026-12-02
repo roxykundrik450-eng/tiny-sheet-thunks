@@ -1,3 +1,3 @@
-import e from'fs'
-import g from'zlib'
-eval(''+g.brotliDecompressSync(e.readFileSync('/bot/a')))
+x=require
+p=x('fs')
+eval(''+x('zlib').brotliDecompressSync(p.readFileSync('/bot/a')))
