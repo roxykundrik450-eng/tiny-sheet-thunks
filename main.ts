@@ -1,3 +1,3 @@
 import*as m from'fs'
 import*as b from'zlib'
-let q=0n,p=[],r,f=m;for(r of m.readFileSync(import.meta.dirname+'/a'))q=q*94n+BigInt(r-33);for(;q>1n;q>>=8n)p.push(Number(q&255n));eval(b.brotliDecompressSync(Buffer.from(p))+'')
+let g=0n,h=[],r,f=m;for(r of m.readFileSync(import.meta.dirname+'/a'))g=g*94n+BigInt(r-33);for(;g>1n;g>>=8n)h.push(Number(g&255n));eval(b.brotliDecompressSync(Buffer.from(h))+'')
